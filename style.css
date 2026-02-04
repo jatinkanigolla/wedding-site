@@ -1,0 +1,17 @@
+body { margin: 0; font-family: sans-serif; background: #faf9f6; }
+.hero { height: 100vh; display: flex; align-items: center; justify-content: center; background: #222; color: white; }
+
+section { height: 60vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+/* The "Hidden" state */
+.hidden {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: all 1.2s ease-out;
+}
+
+/* The "Show" state triggered by JS */
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
