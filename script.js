@@ -7,7 +7,7 @@ window.addEventListener('scroll', () => {
 
     // 1. Move the car across the screen based on scroll %
     // We move it from -150px (off screen left) to 110% (off screen right)
-    car.style.left = (scrollPercent * 120) - 10 + '%';
+    car.style.left = (-20 + (scrollPercent * 140)) + '%';
 
     // 2. Fade the title out as we scroll down
     title.style.opacity = 1 - (scrollPercent * 3);
