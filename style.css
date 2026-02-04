@@ -70,3 +70,22 @@ body, html {
     padding: 100px 20px;
     text-align: center;
 }
+
+.diya {
+    width: 15px;
+    height: 15px;
+    background: radial-gradient(circle, #fff000 0%, #ff8c00 70%);
+    border-radius: 50%;
+    position: absolute;
+    box-shadow: 0 0 15px #ff8c00;
+    animation: flicker 1.5s infinite alternate;
+}
+
+.diya-1 { top: 75%; left: 10%; }
+.diya-2 { top: 78%; left: 50%; animation-delay: 0.5s; }
+.diya-3 { top: 75%; left: 85%; animation-delay: 1s; }
+
+@keyframes flicker {
+    0% { transform: scale(0.9); opacity: 0.6; box-shadow: 0 0 10px #ff8c00; }
+    100% { transform: scale(1.1); opacity: 1; box-shadow: 0 0 25px #ffcc00; }
+}
